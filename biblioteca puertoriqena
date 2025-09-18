@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Antológica de Literatura Puertorriqueña</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Biblioteca Antológica de Literatura Puertorriqueña</h1>
+    <p>Una ventana a las voces literarias de Puerto Rico</p>
+  </header>
+
+  <nav>
+    <a href="#autores">Autores</a>
+    <a href="#movimientos">Movimientos</a>
+    <a href="#antologia">Antología</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="container">
+    <section id="autores">
+      <h2>Autores y Obras</h2>
+      <p><strong>Luis Lloréns Torres</strong> – <em>Alturas de América</em></p>
+      <p><strong>Rosario Ferré</strong> – <em>Papeles de Pandora</em></p>
+      <p><strong>René Marqués</strong> – <em>La carreta</em></p>
+      <p><strong>Mayra Santos-Febres</strong> – <em>Sirena Selena vestida de pena</em></p>
+    </section>
+
+    <section id="movimientos">
+      <h2>Movimientos Literarios</h2>
+      <ul>
+        <li>Siglo XIX y literatura fundacional</li>
+        <li>Modernismo</li>
+        <li>Generación del 30</li>
+        <li>Literatura de la diáspora</li>
+        <li>Contemporáneos y posmodernos</li>
+      </ul>
+    </section>
+
+    <section id="antologia">
+      <h2>Antología Digital</h2>
+      <p>Aquí podrás acceder a fragmentos de textos, enlaces a bibliotecas digitales y lecturas recomendadas.</p>
+    </section>
+
+    <section id="recursos">
+      <h2>Recursos Educativos</h2>
+      <p>Guías de lectura, preguntas de análisis y materiales para estudiantes y docentes.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Quieres colaborar o sugerir un autor? Escríbenos a: 
+        <a href="mailto:info@bibliopuertorriquena.com">info@bibliopuertorriquena.com</a>
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Biblioteca Antológica de Literatura Puertorriqueña</p>
+  </footer>
+</body>
+</html>
